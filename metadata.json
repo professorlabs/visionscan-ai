@@ -1,0 +1,7 @@
+{
+  "name": "VisionScan AI",
+  "description": "Enterprise-grade client-side AI document scanner and PDF utility suite. Professional, secure, and fast.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
